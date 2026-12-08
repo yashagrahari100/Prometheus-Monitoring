@@ -7,7 +7,7 @@ app.use(requestCountMiddleware)
 
 app.get("/user", async (req, res) => {
      res.set("Cache-Control", "no-store");
-      await new Promise((resolve) => setTimeout(resolve, 10000));
+      //await new Promise((resolve) => setTimeout(resolve, 10000));
 
     res.status(200).send({
         name: "John Doe",
